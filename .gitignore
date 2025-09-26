@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Chrome extension files
+*.crx
+*.pem
+
+# Temporary files
+*.tmp
+*.log
